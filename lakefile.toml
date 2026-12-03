@@ -1,0 +1,6 @@
+name = "ListProofs"
+version = "0.1.0"
+defaultTargets = ["ListProofs"]
+
+[[lean_lib]]
+name = "ListProofs"
